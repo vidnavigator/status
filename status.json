@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T14:01:49Z",
+  "updated_at": "2026-12-03T14:06:51Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "partial_outage",
   "components": [
     {
       "id": "transcript",
@@ -384,15 +384,15 @@
       "id": "tweet_statement",
       "name": "Tweet statement",
       "path": "POST /v1/tweet/statement",
-      "state": "checking",
-      "since": "2026-12-03T14:01:49Z",
+      "state": "outage",
+      "since": "2026-12-03T14:06:51Z",
       "checks": [
         {
           "id": "tweet_statement:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-03T14:01:49Z",
-          "last_checked_at": "2026-12-03T14:01:49Z"
+          "state": "down",
+          "since": "2026-12-03T14:06:51Z",
+          "last_checked_at": "2026-12-03T14:06:51Z"
         }
       ]
     }
@@ -881,7 +881,7 @@
     {
       "check": "tweet_statement:x",
       "started_at": "2026-12-03T14:01:49Z",
-      "confirmed_at": null,
+      "confirmed_at": "2026-12-03T14:06:51Z",
       "resolved_at": null,
       "affected": [
         "tweet_statement"
