@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T21:01:22Z",
+  "updated_at": "2026-12-04T21:06:31Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -384,15 +384,15 @@
       "id": "tweet_statement",
       "name": "Tweet statement",
       "path": "POST /v1/tweet/statement",
-      "state": "checking",
-      "since": "2026-12-04T21:01:22Z",
+      "state": "operational",
+      "since": "2026-12-04T21:06:31Z",
       "checks": [
         {
           "id": "tweet_statement:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-04T21:01:22Z",
-          "last_checked_at": "2026-12-04T21:01:22Z"
+          "state": "operational",
+          "since": "2026-12-04T21:06:31Z",
+          "last_checked_at": "2026-12-04T21:06:31Z"
         }
       ]
     }
@@ -922,7 +922,7 @@
       "check": "tweet_statement:x",
       "started_at": "2026-12-04T21:01:22Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-04T21:06:31Z",
       "affected": [
         "tweet_statement"
       ],
