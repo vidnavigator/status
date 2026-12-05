@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T19:12:00Z",
+  "updated_at": "2026-12-05T19:22:33Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "partial_outage",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -320,15 +320,15 @@
       "id": "tiktok_search",
       "name": "TikTok search",
       "path": "POST /v1/tiktok/search",
-      "state": "outage",
-      "since": "2026-12-05T19:12:00Z",
+      "state": "operational",
+      "since": "2026-12-05T19:22:33Z",
       "checks": [
         {
           "id": "tiktok_search:tiktok",
           "name": "TikTok",
-          "state": "down",
-          "since": "2026-12-05T19:12:00Z",
-          "last_checked_at": "2026-12-05T19:12:00Z"
+          "state": "operational",
+          "since": "2026-12-05T19:22:33Z",
+          "last_checked_at": "2026-12-05T19:22:33Z"
         }
       ]
     },
@@ -982,7 +982,7 @@
       "check": "tiktok_search:tiktok",
       "started_at": "2026-12-05T19:04:26Z",
       "confirmed_at": "2026-12-05T19:12:00Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-05T19:22:33Z",
       "affected": [
         "tiktok_search"
       ],
