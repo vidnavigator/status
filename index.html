@@ -148,6 +148,14 @@
   }
   .pager button:disabled { color: var(--muted); cursor: default; opacity: .5; }
   .empty { padding: 20px; color: var(--muted); }
+  .filter { display: flex; align-items: center; gap: 10px; margin: -2px 0 12px; }
+  .filter input {
+    flex: 1; min-width: 0; font: inherit; font-size: 14px; color: var(--ink); background: var(--card);
+    border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px;
+  }
+  .filter input::placeholder { color: var(--muted); }
+  .filter input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .filter small { color: var(--muted); font-size: 13px; white-space: nowrap; }
 
   #tip {
     position: fixed; z-index: 10; pointer-events: none; display: none; max-width: 260px;
@@ -185,6 +193,10 @@
     <div class="heading">
       <h2>API endpoints</h2>
       <div id="ranges" class="ranges" role="group" aria-label="Period shown"></div>
+    </div>
+    <div class="filter">
+      <input type="search" id="filter" placeholder="Filter endpoints: youtube, transcript, tiktok…" aria-label="Filter endpoints" autocomplete="off" spellcheck="false">
+      <small id="filter-count" aria-live="polite"></small>
     </div>
     <section id="components" class="card"><div class="empty">Loading…</div></section>
 
@@ -366,6 +378,18 @@
     });
   }
 
+  // The endpoints filter: words separated by commas, any of them, matched on the endpoint's name, its path
+  // and its platforms. It stays in the address (?q=) so a page with only one's endpoints can be bookmarked.
+  function filterTerms() {
+    return $('filter').value.toLowerCase().split(',').map(function (term) { return term.trim(); }).filter(Boolean);
+  }
+  function matchesFilter(component, terms) {
+    if (!terms.length) return true;
+    var text = [component.name, component.path].concat((component.checks || []).map(function (check) { return check.name; }))
+      .join(' ').toLowerCase();
+    return terms.some(function (term) { return text.indexOf(term) !== -1; });
+  }
+
   function renderComponents(status, now) {
     var box = $('components');
     box.textContent = '';
@@ -375,7 +399,11 @@
     // Segments start on round times (a UTC day, an even hour, a quarter of an hour); the last one holds now.
     var first = Math.ceil(now / cell) * cell - cells * cell;
     renderRanges(range, now - since);
-    (status.components || []).forEach(function (component) {
+    var terms = filterTerms();
+    var all = status.components || [];
+    var shown = all.filter(function (component) { return matchesFilter(component, terms); });
+    $('filter-count').textContent = terms.length ? shown.length + ' of ' + all.length : '';
+    shown.forEach(function (component) {
       var own = (status.incidents || []).filter(function (i) { return affected(i).indexOf(component.id) !== -1; });
       // An endpoint added later has its own start: nothing is shown for it before.
       var started = Math.max(since, Date.parse(component.monitoring_since) || 0);
@@ -420,7 +448,9 @@
       }
       box.appendChild(node);
     });
-    if (!box.children.length) box.appendChild(el('div', 'empty', 'No data yet.'));
+    if (!box.children.length) {
+      box.appendChild(el('div', 'empty', terms.length && all.length ? 'No endpoint matches “' + $('filter').value.trim() + '”.' : 'No data yet.'));
+    }
   }
 
   // The incidents, newest first. Entries that start together are one incident: one line, not one per platform.
@@ -598,6 +628,15 @@
     $('recent').innerHTML = '<div class="empty">No data.</div>';
     $('history').innerHTML = '<section class="card"><div class="empty">No data.</div></section>';
   }
+
+  $('filter').value = new URLSearchParams(location.search).get('q') || '';
+  $('filter').addEventListener('input', function () {
+    var params = new URLSearchParams(location.search);
+    if (this.value.trim()) params.set('q', this.value.trim()); else params.delete('q');
+    var query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+    if (last) renderComponents(last, Date.now());
+  });
 
   $('endpoint').addEventListener('change', function () {
     view.endpoint = this.value;
