@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:01:38Z",
+  "updated_at": "2026-12-11T15:07:01Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-11T15:01:38Z",
+      "state": "operational",
+      "since": "2026-12-11T15:07:01Z",
       "checks": [
         {
           "id": "transcript:youtube",
@@ -35,9 +35,9 @@
         {
           "id": "transcript:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-11T15:01:38Z",
-          "last_checked_at": "2026-12-11T15:01:38Z"
+          "state": "operational",
+          "since": "2026-12-11T15:07:01Z",
+          "last_checked_at": "2026-12-11T15:07:01Z"
         },
         {
           "id": "transcript:facebook",
@@ -225,8 +225,8 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-11T15:01:38Z",
+      "state": "operational",
+      "since": "2026-12-11T15:07:01Z",
       "checks": [
         {
           "id": "extract:youtube",
@@ -252,8 +252,8 @@
         {
           "id": "extract:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-11T15:01:38Z",
+          "state": "operational",
+          "since": "2026-12-11T15:07:01Z",
           "last_checked_at": "2026-12-11T15:01:38Z"
         },
         {
@@ -420,15 +420,15 @@
       "id": "tiktok_live_search",
       "name": "TikTok LIVE search",
       "path": "POST /v1/tiktok/live/search",
-      "state": "checking",
-      "since": "2026-12-11T15:01:38Z",
+      "state": "operational",
+      "since": "2026-12-11T15:07:01Z",
       "checks": [
         {
           "id": "tiktok_live_search:tiktok",
           "name": "TikTok",
-          "state": "checking",
-          "since": "2026-12-11T15:01:38Z",
-          "last_checked_at": "2026-12-11T15:01:38Z"
+          "state": "operational",
+          "since": "2026-12-11T15:07:01Z",
+          "last_checked_at": "2026-12-11T15:07:01Z"
         }
       ]
     },
@@ -436,15 +436,15 @@
       "id": "tiktok_live_room",
       "name": "TikTok LIVE room",
       "path": "POST /v1/tiktok/live/room",
-      "state": "checking",
-      "since": "2026-12-11T15:01:38Z",
+      "state": "operational",
+      "since": "2026-12-11T15:07:01Z",
       "checks": [
         {
           "id": "tiktok_live_room:tiktok",
           "name": "TikTok",
-          "state": "checking",
-          "since": "2026-12-11T15:01:38Z",
-          "last_checked_at": "2026-12-11T15:01:38Z"
+          "state": "operational",
+          "since": "2026-12-11T15:07:01Z",
+          "last_checked_at": "2026-12-11T15:07:01Z"
         }
       ]
     },
@@ -1098,7 +1098,7 @@
       "check": "transcript:x",
       "started_at": "2026-12-11T15:01:38Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-11T15:07:01Z",
       "affected": [
         "transcript",
         "extract"
@@ -1109,7 +1109,7 @@
       "check": "tiktok_live_search:tiktok",
       "started_at": "2026-12-11T15:01:38Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-11T15:07:01Z",
       "affected": [
         "tiktok_live_search",
         "tiktok_live_room"
