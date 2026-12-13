@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T20:01:41Z",
+  "updated_at": "2026-12-13T20:06:52Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -371,15 +371,15 @@
       "id": "youtube_live_transcribe",
       "name": "YouTube live transcription",
       "path": "POST /v1/youtube/live/transcribe",
-      "state": "checking",
-      "since": "2026-12-13T20:01:41Z",
+      "state": "operational",
+      "since": "2026-12-13T20:06:52Z",
       "checks": [
         {
           "id": "youtube_live_transcribe:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-13T20:01:41Z",
-          "last_checked_at": "2026-12-13T20:01:41Z"
+          "state": "operational",
+          "since": "2026-12-13T20:06:52Z",
+          "last_checked_at": "2026-12-13T20:06:52Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -1173,7 +1173,7 @@
       "check": "youtube_live_transcribe:youtube",
       "started_at": "2026-12-13T20:01:41Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-13T20:06:52Z",
       "affected": [
         "youtube_live_transcribe"
       ],
