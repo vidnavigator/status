@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T13:02:00Z",
+  "updated_at": "2026-12-14T13:07:12Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -503,15 +503,15 @@
       "id": "snapchat_topic",
       "name": "Snapchat topic",
       "path": "POST /v1/snapchat/topic",
-      "state": "checking",
-      "since": "2026-12-14T13:02:00Z",
+      "state": "operational",
+      "since": "2026-12-14T13:07:12Z",
       "checks": [
         {
           "id": "snapchat_topic:snapchat",
           "name": "Snapchat",
-          "state": "checking",
-          "since": "2026-12-14T13:02:00Z",
-          "last_checked_at": "2026-12-14T13:02:00Z"
+          "state": "operational",
+          "since": "2026-12-14T13:07:12Z",
+          "last_checked_at": "2026-12-14T13:07:12Z"
         }
       ],
       "monitoring_since": "2026-12-13T22:01:51Z"
@@ -571,15 +571,15 @@
       "id": "snapchat_video",
       "name": "Snapchat video",
       "path": "POST /v1/snapchat/video",
-      "state": "checking",
-      "since": "2026-12-14T13:02:00Z",
+      "state": "operational",
+      "since": "2026-12-14T13:07:12Z",
       "checks": [
         {
           "id": "snapchat_video:snapchat",
           "name": "Snapchat",
-          "state": "checking",
-          "since": "2026-12-14T13:02:00Z",
-          "last_checked_at": "2026-12-14T13:02:00Z"
+          "state": "operational",
+          "since": "2026-12-14T13:07:12Z",
+          "last_checked_at": "2026-12-14T13:07:12Z"
         }
       ],
       "monitoring_since": "2026-12-13T22:01:51Z"
@@ -1333,7 +1333,7 @@
       "check": "snapchat_topic:snapchat",
       "started_at": "2026-12-14T13:02:00Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-14T13:07:12Z",
       "affected": [
         "snapchat_topic"
       ],
@@ -1343,7 +1343,7 @@
       "check": "snapchat_video:snapchat",
       "started_at": "2026-12-14T13:02:00Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-14T13:07:12Z",
       "affected": [
         "snapchat_video"
       ],
