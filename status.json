@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T02:01:46Z",
+  "updated_at": "2026-12-14T02:07:00Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "partial_outage",
   "components": [
     {
       "id": "transcript",
@@ -452,15 +452,15 @@
       "id": "tiktok_live_transcribe",
       "name": "TikTok LIVE transcription",
       "path": "POST /v1/tiktok/live/transcribe",
-      "state": "checking",
-      "since": "2026-12-14T02:01:46Z",
+      "state": "outage",
+      "since": "2026-12-14T02:07:00Z",
       "checks": [
         {
           "id": "tiktok_live_transcribe:tiktok",
           "name": "TikTok",
-          "state": "checking",
-          "since": "2026-12-14T02:01:46Z",
-          "last_checked_at": "2026-12-14T02:01:46Z"
+          "state": "down",
+          "since": "2026-12-14T02:07:00Z",
+          "last_checked_at": "2026-12-14T02:07:00Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -1311,7 +1311,7 @@
     {
       "check": "tiktok_live_transcribe:tiktok",
       "started_at": "2026-12-14T02:01:46Z",
-      "confirmed_at": null,
+      "confirmed_at": "2026-12-14T02:07:00Z",
       "resolved_at": null,
       "affected": [
         "tiktok_live_transcribe"
