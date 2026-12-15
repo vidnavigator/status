@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:07:26Z",
+  "updated_at": "2026-12-15T22:17:59Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
   "overall": "partial_outage",
   "components": [
@@ -72,7 +72,7 @@
           "name": "Snapchat",
           "state": "down",
           "since": "2026-12-15T22:07:26Z",
-          "last_checked_at": "2026-12-15T22:07:26Z"
+          "last_checked_at": "2026-12-15T22:17:59Z"
         }
       ]
     },
@@ -144,7 +144,7 @@
           "name": "Snapchat",
           "state": "down",
           "since": "2026-12-15T22:07:26Z",
-          "last_checked_at": "2026-12-15T22:07:26Z"
+          "last_checked_at": "2026-12-15T22:17:59Z"
         }
       ]
     },
@@ -216,7 +216,7 @@
           "name": "Snapchat",
           "state": "down",
           "since": "2026-12-15T22:07:26Z",
-          "last_checked_at": "2026-12-15T22:07:26Z"
+          "last_checked_at": "2026-12-15T22:17:59Z"
         }
       ],
       "monitoring_since": "2026-11-15T14:01:02Z"
@@ -296,7 +296,7 @@
           "name": "Snapchat",
           "state": "down",
           "since": "2026-12-15T22:07:26Z",
-          "last_checked_at": "2026-12-15T22:07:26Z"
+          "last_checked_at": "2026-12-15T22:17:59Z"
         }
       ]
     },
@@ -562,7 +562,7 @@
           "name": "Snapchat",
           "state": "down",
           "since": "2026-12-15T22:07:26Z",
-          "last_checked_at": "2026-12-15T22:07:26Z"
+          "last_checked_at": "2026-12-15T22:17:59Z"
         }
       ],
       "monitoring_since": "2026-12-13T22:01:51Z"
@@ -579,7 +579,7 @@
           "name": "Snapchat",
           "state": "down",
           "since": "2026-12-15T22:07:26Z",
-          "last_checked_at": "2026-12-15T22:07:26Z"
+          "last_checked_at": "2026-12-15T22:17:59Z"
         }
       ],
       "monitoring_since": "2026-12-13T22:01:51Z"
