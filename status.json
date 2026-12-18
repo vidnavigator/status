@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:01:48Z",
+  "updated_at": "2026-12-18T08:06:57Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "partial_outage",
   "components": [
     {
       "id": "transcript",
@@ -371,15 +371,15 @@
       "id": "youtube_live_transcribe",
       "name": "YouTube live transcription",
       "path": "POST /v1/youtube/live/transcribe",
-      "state": "checking",
-      "since": "2026-12-18T08:01:48Z",
+      "state": "outage",
+      "since": "2026-12-18T08:06:57Z",
       "checks": [
         {
           "id": "youtube_live_transcribe:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-18T08:01:48Z",
-          "last_checked_at": "2026-12-18T08:01:48Z"
+          "state": "down",
+          "since": "2026-12-18T08:06:57Z",
+          "last_checked_at": "2026-12-18T08:06:57Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -1508,7 +1508,7 @@
     {
       "check": "youtube_live_transcribe:youtube",
       "started_at": "2026-12-18T08:01:48Z",
-      "confirmed_at": null,
+      "confirmed_at": "2026-12-18T08:06:57Z",
       "resolved_at": null,
       "affected": [
         "youtube_live_transcribe"
