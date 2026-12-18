@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T17:02:04Z",
+  "updated_at": "2026-12-18T17:07:23Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-18T17:02:04Z",
+      "state": "operational",
+      "since": "2026-12-18T17:07:23Z",
       "checks": [
         {
           "id": "transcript:youtube",
@@ -21,9 +21,9 @@
         {
           "id": "transcript:youtube_shorts",
           "name": "YouTube Shorts",
-          "state": "checking",
-          "since": "2026-12-18T17:02:04Z",
-          "last_checked_at": "2026-12-18T17:02:04Z"
+          "state": "operational",
+          "since": "2026-12-18T17:07:23Z",
+          "last_checked_at": "2026-12-18T17:07:23Z"
         },
         {
           "id": "transcript:tiktok",
@@ -225,8 +225,8 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-18T17:02:04Z",
+      "state": "operational",
+      "since": "2026-12-18T17:07:23Z",
       "checks": [
         {
           "id": "extract:youtube",
@@ -238,9 +238,9 @@
         {
           "id": "extract:youtube_shorts",
           "name": "YouTube Shorts",
-          "state": "checking",
-          "since": "2026-12-18T17:02:04Z",
-          "last_checked_at": "2026-12-18T17:02:04Z"
+          "state": "operational",
+          "since": "2026-12-18T17:07:23Z",
+          "last_checked_at": "2026-12-18T17:07:23Z"
         },
         {
           "id": "extract:tiktok",
@@ -371,15 +371,15 @@
       "id": "youtube_live_transcribe",
       "name": "YouTube live transcription",
       "path": "POST /v1/youtube/live/transcribe",
-      "state": "checking",
-      "since": "2026-12-18T17:02:04Z",
+      "state": "operational",
+      "since": "2026-12-18T17:07:23Z",
       "checks": [
         {
           "id": "youtube_live_transcribe:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-18T17:02:04Z",
-          "last_checked_at": "2026-12-18T17:02:04Z"
+          "state": "operational",
+          "since": "2026-12-18T17:07:23Z",
+          "last_checked_at": "2026-12-18T17:07:23Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -1559,7 +1559,7 @@
       "check": "transcript:youtube_shorts",
       "started_at": "2026-12-18T17:02:04Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-18T17:07:23Z",
       "affected": [
         "transcript",
         "extract"
@@ -1570,7 +1570,7 @@
       "check": "youtube_live_transcribe:youtube",
       "started_at": "2026-12-18T17:02:04Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-18T17:07:23Z",
       "affected": [
         "youtube_live_transcribe"
       ],
