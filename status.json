@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T02:01:44Z",
+  "updated_at": "2026-12-19T02:06:48Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-19T02:01:44Z",
+      "state": "operational",
+      "since": "2026-12-19T02:06:48Z",
       "checks": [
         {
           "id": "transcript:youtube",
@@ -21,9 +21,9 @@
         {
           "id": "transcript:youtube_shorts",
           "name": "YouTube Shorts",
-          "state": "checking",
-          "since": "2026-12-19T02:01:44Z",
-          "last_checked_at": "2026-12-19T02:01:44Z"
+          "state": "operational",
+          "since": "2026-12-19T02:06:48Z",
+          "last_checked_at": "2026-12-19T02:06:48Z"
         },
         {
           "id": "transcript:tiktok",
@@ -225,8 +225,8 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-19T02:01:44Z",
+      "state": "operational",
+      "since": "2026-12-19T02:06:48Z",
       "checks": [
         {
           "id": "extract:youtube",
@@ -238,9 +238,9 @@
         {
           "id": "extract:youtube_shorts",
           "name": "YouTube Shorts",
-          "state": "checking",
-          "since": "2026-12-19T02:01:44Z",
-          "last_checked_at": "2026-12-19T02:01:44Z"
+          "state": "operational",
+          "since": "2026-12-19T02:06:48Z",
+          "last_checked_at": "2026-12-19T02:06:48Z"
         },
         {
           "id": "extract:tiktok",
@@ -1610,7 +1610,7 @@
       "check": "transcript:youtube_shorts",
       "started_at": "2026-12-19T02:01:44Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-19T02:06:48Z",
       "affected": [
         "transcript",
         "extract"
