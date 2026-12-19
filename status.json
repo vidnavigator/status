@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:01:43Z",
+  "updated_at": "2026-12-19T04:06:46Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-19T04:01:43Z",
+      "state": "operational",
+      "since": "2026-12-19T04:06:46Z",
       "checks": [
         {
           "id": "transcript:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-19T04:01:43Z",
-          "last_checked_at": "2026-12-19T04:01:43Z"
+          "state": "operational",
+          "since": "2026-12-19T04:06:46Z",
+          "last_checked_at": "2026-12-19T04:06:46Z"
         },
         {
           "id": "transcript:youtube_shorts",
@@ -225,14 +225,14 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-19T04:01:43Z",
+      "state": "operational",
+      "since": "2026-12-19T04:06:46Z",
       "checks": [
         {
           "id": "extract:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-19T04:01:43Z",
+          "state": "operational",
+          "since": "2026-12-19T04:06:46Z",
           "last_checked_at": "2026-12-19T04:01:43Z"
         },
         {
@@ -1621,7 +1621,7 @@
       "check": "transcript:youtube",
       "started_at": "2026-12-19T04:01:43Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-19T04:06:46Z",
       "affected": [
         "transcript",
         "extract"
