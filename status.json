@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T15:01:36Z",
+  "updated_at": "2026-12-22T15:06:59Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "partial_outage",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-22T15:01:36Z",
+      "state": "partial_outage",
+      "since": "2026-12-22T15:06:59Z",
       "checks": [
         {
           "id": "transcript:youtube",
@@ -35,9 +35,9 @@
         {
           "id": "transcript:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-22T15:01:36Z",
-          "last_checked_at": "2026-12-22T15:01:36Z"
+          "state": "down",
+          "since": "2026-12-22T15:06:59Z",
+          "last_checked_at": "2026-12-22T15:06:59Z"
         },
         {
           "id": "transcript:facebook",
@@ -80,8 +80,8 @@
       "id": "transcribe",
       "name": "Transcription",
       "path": "POST /v1/transcribe",
-      "state": "checking",
-      "since": "2026-12-22T15:01:36Z",
+      "state": "partial_outage",
+      "since": "2026-12-22T15:06:59Z",
       "checks": [
         {
           "id": "transcribe:youtube",
@@ -100,9 +100,9 @@
         {
           "id": "transcribe:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-22T15:01:36Z",
-          "last_checked_at": "2026-12-22T15:01:36Z"
+          "state": "down",
+          "since": "2026-12-22T15:06:59Z",
+          "last_checked_at": "2026-12-22T15:06:59Z"
         },
         {
           "id": "transcribe:facebook",
@@ -152,8 +152,8 @@
       "id": "watch",
       "name": "Watch",
       "path": "POST /v1/watch",
-      "state": "checking",
-      "since": "2026-12-22T15:01:36Z",
+      "state": "partial_outage",
+      "since": "2026-12-22T15:06:59Z",
       "checks": [
         {
           "id": "watch:youtube",
@@ -172,9 +172,9 @@
         {
           "id": "watch:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-22T15:01:36Z",
-          "last_checked_at": "2026-12-22T15:01:36Z"
+          "state": "down",
+          "since": "2026-12-22T15:06:59Z",
+          "last_checked_at": "2026-12-22T15:06:59Z"
         },
         {
           "id": "watch:facebook",
@@ -225,8 +225,8 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-22T15:01:36Z",
+      "state": "partial_outage",
+      "since": "2026-12-22T15:06:59Z",
       "checks": [
         {
           "id": "extract:youtube",
@@ -252,9 +252,9 @@
         {
           "id": "extract:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-22T15:01:36Z",
-          "last_checked_at": "2026-12-22T15:01:36Z"
+          "state": "down",
+          "since": "2026-12-22T15:06:59Z",
+          "last_checked_at": "2026-12-22T15:06:59Z"
         },
         {
           "id": "extract:facebook",
@@ -1765,7 +1765,7 @@
     {
       "check": "transcript:x",
       "started_at": "2026-12-22T15:01:36Z",
-      "confirmed_at": null,
+      "confirmed_at": "2026-12-22T15:06:59Z",
       "resolved_at": null,
       "affected": [
         "transcript",
@@ -1776,7 +1776,7 @@
     {
       "check": "transcribe:x",
       "started_at": "2026-12-22T15:01:36Z",
-      "confirmed_at": null,
+      "confirmed_at": "2026-12-22T15:06:59Z",
       "resolved_at": null,
       "affected": [
         "transcribe",
@@ -1787,7 +1787,7 @@
     {
       "check": "watch:x",
       "started_at": "2026-12-22T15:01:36Z",
-      "confirmed_at": null,
+      "confirmed_at": "2026-12-22T15:06:59Z",
       "resolved_at": null,
       "affected": [
         "watch"
