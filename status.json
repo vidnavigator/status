@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:01:33Z",
+  "updated_at": "2026-12-22T12:07:03Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -337,15 +337,15 @@
       "id": "youtube_live_search",
       "name": "YouTube live search",
       "path": "POST /v1/youtube/live/search",
-      "state": "checking",
-      "since": "2026-12-22T12:01:33Z",
+      "state": "operational",
+      "since": "2026-12-22T12:07:03Z",
       "checks": [
         {
           "id": "youtube_live_search:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-22T12:01:33Z",
-          "last_checked_at": "2026-12-22T12:01:33Z"
+          "state": "operational",
+          "since": "2026-12-22T12:07:03Z",
+          "last_checked_at": "2026-12-22T12:07:03Z"
         }
       ],
       "monitoring_since": "2026-12-07T18:01:37Z"
@@ -1756,7 +1756,7 @@
       "check": "youtube_live_search:youtube",
       "started_at": "2026-12-22T12:01:33Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-22T12:07:03Z",
       "affected": [
         "youtube_live_search"
       ],
