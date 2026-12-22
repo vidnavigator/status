@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T21:06:52Z",
+  "updated_at": "2026-12-22T21:17:10Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "partial_outage",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -304,15 +304,15 @@
       "id": "youtube_search",
       "name": "YouTube search",
       "path": "POST /v1/youtube/search",
-      "state": "outage",
-      "since": "2026-12-22T21:06:52Z",
+      "state": "operational",
+      "since": "2026-12-22T21:17:10Z",
       "checks": [
         {
           "id": "youtube_search:youtube",
           "name": "YouTube",
-          "state": "down",
-          "since": "2026-12-22T21:06:52Z",
-          "last_checked_at": "2026-12-22T21:06:52Z"
+          "state": "operational",
+          "since": "2026-12-22T21:17:10Z",
+          "last_checked_at": "2026-12-22T21:17:10Z"
         }
       ]
     },
@@ -1851,7 +1851,7 @@
       "check": "youtube_search:youtube",
       "started_at": "2026-12-22T21:01:47Z",
       "confirmed_at": "2026-12-22T21:06:52Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-22T21:17:10Z",
       "affected": [
         "youtube_search"
       ],
