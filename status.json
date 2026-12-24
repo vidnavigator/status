@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T05:01:44Z",
+  "updated_at": "2026-12-24T05:06:48Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -476,15 +476,15 @@
       "id": "snapchat_search",
       "name": "Snapchat search",
       "path": "POST /v1/snapchat/search",
-      "state": "checking",
-      "since": "2026-12-24T05:01:44Z",
+      "state": "operational",
+      "since": "2026-12-24T05:06:48Z",
       "checks": [
         {
           "id": "snapchat_search:snapchat",
           "name": "Snapchat",
-          "state": "checking",
-          "since": "2026-12-24T05:01:44Z",
-          "last_checked_at": "2026-12-24T05:01:44Z"
+          "state": "operational",
+          "since": "2026-12-24T05:06:48Z",
+          "last_checked_at": "2026-12-24T05:06:48Z"
         }
       ],
       "monitoring_since": "2026-12-13T22:01:51Z"
@@ -1878,7 +1878,7 @@
       "check": "snapchat_search:snapchat",
       "started_at": "2026-12-24T05:01:44Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-24T05:06:48Z",
       "affected": [
         "snapchat_search"
       ],
