@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T20:02:07Z",
+  "updated_at": "2026-12-27T20:07:18Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -328,15 +328,15 @@
       "id": "youtube_search",
       "name": "YouTube search",
       "path": "POST /v1/youtube/search",
-      "state": "checking",
-      "since": "2026-12-27T20:02:07Z",
+      "state": "operational",
+      "since": "2026-12-27T20:07:18Z",
       "checks": [
         {
           "id": "youtube_search:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-27T20:02:07Z",
-          "last_checked_at": "2026-12-27T20:02:07Z"
+          "state": "operational",
+          "since": "2026-12-27T20:07:18Z",
+          "last_checked_at": "2026-12-27T20:07:18Z"
         }
       ]
     },
@@ -361,15 +361,15 @@
       "id": "youtube_live_search",
       "name": "YouTube live search",
       "path": "POST /v1/youtube/live/search",
-      "state": "checking",
-      "since": "2026-12-27T20:02:07Z",
+      "state": "operational",
+      "since": "2026-12-27T20:07:18Z",
       "checks": [
         {
           "id": "youtube_live_search:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-27T20:02:07Z",
-          "last_checked_at": "2026-12-27T20:02:07Z"
+          "state": "operational",
+          "since": "2026-12-27T20:07:18Z",
+          "last_checked_at": "2026-12-27T20:07:18Z"
         }
       ],
       "monitoring_since": "2026-12-07T18:01:37Z"
@@ -1974,7 +1974,7 @@
       "check": "youtube_search:youtube",
       "started_at": "2026-12-27T20:02:07Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-27T20:07:18Z",
       "affected": [
         "youtube_search"
       ],
@@ -1984,7 +1984,7 @@
       "check": "youtube_live_search:youtube",
       "started_at": "2026-12-27T20:02:07Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-27T20:07:18Z",
       "affected": [
         "youtube_live_search"
       ],
