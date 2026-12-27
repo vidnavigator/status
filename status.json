@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T14:01:43Z",
+  "updated_at": "2026-12-27T14:06:54Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-27T14:01:43Z",
+      "state": "operational",
+      "since": "2026-12-27T14:06:54Z",
       "checks": [
         {
           "id": "transcript:youtube",
@@ -35,9 +35,9 @@
         {
           "id": "transcript:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-27T14:01:43Z",
-          "last_checked_at": "2026-12-27T14:01:43Z"
+          "state": "operational",
+          "since": "2026-12-27T14:06:54Z",
+          "last_checked_at": "2026-12-27T14:06:54Z"
         },
         {
           "id": "transcript:facebook",
@@ -176,8 +176,8 @@
       "id": "watch",
       "name": "Watch",
       "path": "POST /v1/watch",
-      "state": "checking",
-      "since": "2026-12-27T14:01:43Z",
+      "state": "operational",
+      "since": "2026-12-27T14:06:54Z",
       "checks": [
         {
           "id": "watch:youtube",
@@ -196,9 +196,9 @@
         {
           "id": "watch:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-27T14:01:43Z",
-          "last_checked_at": "2026-12-27T14:01:43Z"
+          "state": "operational",
+          "since": "2026-12-27T14:06:54Z",
+          "last_checked_at": "2026-12-27T14:06:54Z"
         },
         {
           "id": "watch:facebook",
@@ -249,8 +249,8 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-27T14:01:43Z",
+      "state": "operational",
+      "since": "2026-12-27T14:06:54Z",
       "checks": [
         {
           "id": "extract:youtube",
@@ -276,8 +276,8 @@
         {
           "id": "extract:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-27T14:01:43Z",
+          "state": "operational",
+          "since": "2026-12-27T14:06:54Z",
           "last_checked_at": "2026-12-27T14:01:43Z"
         },
         {
@@ -1953,7 +1953,7 @@
       "check": "transcript:x",
       "started_at": "2026-12-27T14:01:43Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-27T14:06:54Z",
       "affected": [
         "transcript",
         "extract"
@@ -1964,7 +1964,7 @@
       "check": "watch:x",
       "started_at": "2026-12-27T14:01:43Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-27T14:06:54Z",
       "affected": [
         "watch"
       ],
