@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T12:02:42Z",
+  "updated_at": "2026-12-29T12:08:09Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -166,15 +166,15 @@
       "id": "transcribe_speakers",
       "name": "Transcription with speakers",
       "path": "POST /v1/transcribe",
-      "state": "checking",
-      "since": "2026-12-29T12:02:42Z",
+      "state": "operational",
+      "since": "2026-12-29T12:08:09Z",
       "checks": [
         {
           "id": "transcribe_speakers:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-29T12:02:42Z",
-          "last_checked_at": "2026-12-29T12:02:42Z"
+          "state": "operational",
+          "since": "2026-12-29T12:08:09Z",
+          "last_checked_at": "2026-12-29T12:08:09Z"
         },
         {
           "id": "transcribe_speakers:instagram",
@@ -2251,7 +2251,7 @@
       "check": "transcribe_speakers:youtube",
       "started_at": "2026-12-29T12:02:42Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-29T12:08:09Z",
       "affected": [
         "transcribe_speakers"
       ],
