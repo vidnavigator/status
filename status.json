@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T23:02:54Z",
+  "updated_at": "2026-12-31T23:07:59Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -528,15 +528,15 @@
       "id": "tiktok_live_transcribe",
       "name": "TikTok LIVE transcription",
       "path": "POST /v1/tiktok/live/transcribe",
-      "state": "checking",
-      "since": "2026-12-31T23:02:54Z",
+      "state": "operational",
+      "since": "2026-12-31T23:07:59Z",
       "checks": [
         {
           "id": "tiktok_live_transcribe:tiktok",
           "name": "TikTok",
-          "state": "checking",
-          "since": "2026-12-31T23:02:54Z",
-          "last_checked_at": "2026-12-31T23:02:54Z"
+          "state": "operational",
+          "since": "2026-12-31T23:07:59Z",
+          "last_checked_at": "2026-12-31T23:07:59Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -2335,7 +2335,7 @@
       "check": "tiktok_live_transcribe:tiktok",
       "started_at": "2026-12-31T23:02:54Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-31T23:07:59Z",
       "affected": [
         "tiktok_live_transcribe"
       ],
