@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T07:02:36Z",
+  "updated_at": "2026-12-31T07:07:46Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
       "name": "Transcript",
       "path": "POST /v1/transcript",
-      "state": "checking",
-      "since": "2026-12-31T07:02:36Z",
+      "state": "operational",
+      "since": "2026-12-31T07:07:46Z",
       "checks": [
         {
           "id": "transcript:youtube",
@@ -35,9 +35,9 @@
         {
           "id": "transcript:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-31T07:02:36Z",
-          "last_checked_at": "2026-12-31T07:02:36Z"
+          "state": "operational",
+          "since": "2026-12-31T07:07:46Z",
+          "last_checked_at": "2026-12-31T07:07:46Z"
         },
         {
           "id": "transcript:facebook",
@@ -87,8 +87,8 @@
       "id": "transcribe",
       "name": "Transcription",
       "path": "POST /v1/transcribe",
-      "state": "checking",
-      "since": "2026-12-31T07:02:36Z",
+      "state": "operational",
+      "since": "2026-12-31T07:07:46Z",
       "checks": [
         {
           "id": "transcribe:youtube",
@@ -121,9 +121,9 @@
         {
           "id": "transcribe:facebook_watch",
           "name": "Facebook Watch",
-          "state": "checking",
-          "since": "2026-12-31T07:02:36Z",
-          "last_checked_at": "2026-12-31T07:02:36Z"
+          "state": "operational",
+          "since": "2026-12-31T07:07:46Z",
+          "last_checked_at": "2026-12-31T07:07:46Z"
         },
         {
           "id": "transcribe:vimeo",
@@ -270,8 +270,8 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-31T07:02:36Z",
+      "state": "operational",
+      "since": "2026-12-31T07:07:46Z",
       "checks": [
         {
           "id": "extract:youtube",
@@ -297,8 +297,8 @@
         {
           "id": "extract:x",
           "name": "X",
-          "state": "checking",
-          "since": "2026-12-31T07:02:36Z",
+          "state": "operational",
+          "since": "2026-12-31T07:07:46Z",
           "last_checked_at": "2026-12-31T07:02:36Z"
         },
         {
@@ -311,8 +311,8 @@
         {
           "id": "extract:facebook_watch",
           "name": "Facebook Watch",
-          "state": "checking",
-          "since": "2026-12-31T07:02:36Z",
+          "state": "operational",
+          "since": "2026-12-31T07:07:46Z",
           "last_checked_at": "2026-12-31T07:02:36Z"
         },
         {
@@ -2282,7 +2282,7 @@
       "check": "transcript:x",
       "started_at": "2026-12-31T07:02:36Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-31T07:07:46Z",
       "affected": [
         "transcript",
         "extract"
@@ -2293,7 +2293,7 @@
       "check": "transcribe:facebook_watch",
       "started_at": "2026-12-31T07:02:36Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-31T07:07:46Z",
       "affected": [
         "transcribe",
         "extract"
