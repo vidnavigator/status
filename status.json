@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T14:03:18Z",
+  "updated_at": "2026-12-31T14:09:53Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -87,15 +87,15 @@
       "id": "transcribe",
       "name": "Transcription",
       "path": "POST /v1/transcribe",
-      "state": "checking",
-      "since": "2026-12-31T14:03:18Z",
+      "state": "operational",
+      "since": "2026-12-31T14:09:53Z",
       "checks": [
         {
           "id": "transcribe:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-31T14:03:18Z",
-          "last_checked_at": "2026-12-31T14:03:18Z"
+          "state": "operational",
+          "since": "2026-12-31T14:09:53Z",
+          "last_checked_at": "2026-12-31T14:09:53Z"
         },
         {
           "id": "transcribe:tiktok",
@@ -270,14 +270,14 @@
       "id": "extract",
       "name": "Data extraction",
       "path": "POST /v1/extract",
-      "state": "checking",
-      "since": "2026-12-31T14:03:18Z",
+      "state": "operational",
+      "since": "2026-12-31T14:09:53Z",
       "checks": [
         {
           "id": "extract:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2026-12-31T14:03:18Z",
+          "state": "operational",
+          "since": "2026-12-31T14:09:53Z",
           "last_checked_at": "2026-12-31T14:03:18Z"
         },
         {
@@ -2304,7 +2304,7 @@
       "check": "transcribe:youtube",
       "started_at": "2026-12-31T14:03:18Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2026-12-31T14:09:53Z",
       "affected": [
         "transcribe",
         "extract"
