@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:20:06Z",
+  "updated_at": "2027-01-01T18:30:23Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
   "overall": "partial_outage",
   "components": [
@@ -431,7 +431,7 @@
           "name": "YouTube",
           "state": "down",
           "since": "2027-01-01T18:09:15Z",
-          "last_checked_at": "2027-01-01T18:20:06Z"
+          "last_checked_at": "2027-01-01T18:30:23Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
