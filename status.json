@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:09:15Z",
+  "updated_at": "2027-01-01T18:20:06Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
   "overall": "partial_outage",
   "components": [
@@ -431,7 +431,7 @@
           "name": "YouTube",
           "state": "down",
           "since": "2027-01-01T18:09:15Z",
-          "last_checked_at": "2027-01-01T18:09:15Z"
+          "last_checked_at": "2027-01-01T18:20:06Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -440,15 +440,15 @@
       "id": "youtube_live_watch",
       "name": "YouTube live watch",
       "path": "POST /v1/youtube/live/watch",
-      "state": "outage",
-      "since": "2027-01-01T18:09:15Z",
+      "state": "operational",
+      "since": "2027-01-01T18:20:06Z",
       "checks": [
         {
           "id": "youtube_live_watch:youtube",
           "name": "YouTube",
-          "state": "down",
-          "since": "2027-01-01T18:09:15Z",
-          "last_checked_at": "2027-01-01T18:09:15Z"
+          "state": "operational",
+          "since": "2027-01-01T18:20:06Z",
+          "last_checked_at": "2027-01-01T18:20:06Z"
         }
       ],
       "monitoring_since": "2026-12-29T01:02:41Z"
@@ -2376,7 +2376,7 @@
       "check": "youtube_live_watch:youtube",
       "started_at": "2027-01-01T18:03:10Z",
       "confirmed_at": "2027-01-01T18:09:15Z",
-      "resolved_at": null,
+      "resolved_at": "2027-01-01T18:20:06Z",
       "affected": [
         "youtube_live_watch"
       ],
