@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T18:03:10Z",
+  "updated_at": "2027-01-01T18:09:15Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "partial_outage",
   "components": [
     {
       "id": "transcript",
@@ -166,15 +166,15 @@
       "id": "transcribe_speakers",
       "name": "Transcription with speakers",
       "path": "POST /v1/transcribe",
-      "state": "checking",
-      "since": "2027-01-01T18:03:10Z",
+      "state": "operational",
+      "since": "2027-01-01T18:09:15Z",
       "checks": [
         {
           "id": "transcribe_speakers:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2027-01-01T18:03:10Z",
-          "last_checked_at": "2027-01-01T18:03:10Z"
+          "state": "operational",
+          "since": "2027-01-01T18:09:15Z",
+          "last_checked_at": "2027-01-01T18:09:15Z"
         },
         {
           "id": "transcribe_speakers:instagram",
@@ -423,15 +423,15 @@
       "id": "youtube_live_transcribe",
       "name": "YouTube live transcription",
       "path": "POST /v1/youtube/live/transcribe",
-      "state": "checking",
-      "since": "2027-01-01T18:03:10Z",
+      "state": "outage",
+      "since": "2027-01-01T18:09:15Z",
       "checks": [
         {
           "id": "youtube_live_transcribe:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2027-01-01T18:03:10Z",
-          "last_checked_at": "2027-01-01T18:03:10Z"
+          "state": "down",
+          "since": "2027-01-01T18:09:15Z",
+          "last_checked_at": "2027-01-01T18:09:15Z"
         }
       ],
       "monitoring_since": "2026-12-07T21:04:49Z"
@@ -440,15 +440,15 @@
       "id": "youtube_live_watch",
       "name": "YouTube live watch",
       "path": "POST /v1/youtube/live/watch",
-      "state": "checking",
-      "since": "2027-01-01T18:03:10Z",
+      "state": "outage",
+      "since": "2027-01-01T18:09:15Z",
       "checks": [
         {
           "id": "youtube_live_watch:youtube",
           "name": "YouTube",
-          "state": "checking",
-          "since": "2027-01-01T18:03:10Z",
-          "last_checked_at": "2027-01-01T18:03:10Z"
+          "state": "down",
+          "since": "2027-01-01T18:09:15Z",
+          "last_checked_at": "2027-01-01T18:09:15Z"
         }
       ],
       "monitoring_since": "2026-12-29T01:02:41Z"
@@ -2356,7 +2356,7 @@
       "check": "transcribe_speakers:youtube",
       "started_at": "2027-01-01T18:03:10Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2027-01-01T18:09:15Z",
       "affected": [
         "transcribe_speakers"
       ],
@@ -2365,7 +2365,7 @@
     {
       "check": "youtube_live_transcribe:youtube",
       "started_at": "2027-01-01T18:03:10Z",
-      "confirmed_at": null,
+      "confirmed_at": "2027-01-01T18:09:15Z",
       "resolved_at": null,
       "affected": [
         "youtube_live_transcribe"
@@ -2375,7 +2375,7 @@
     {
       "check": "youtube_live_watch:youtube",
       "started_at": "2027-01-01T18:03:10Z",
-      "confirmed_at": null,
+      "confirmed_at": "2027-01-01T18:09:15Z",
       "resolved_at": null,
       "affected": [
         "youtube_live_watch"
