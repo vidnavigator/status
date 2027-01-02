@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T04:02:28Z",
+  "updated_at": "2027-01-02T04:07:40Z",
   "monitoring_since": "2026-11-11T14:00:43Z",
-  "overall": "checking",
+  "overall": "operational",
   "components": [
     {
       "id": "transcript",
@@ -489,15 +489,15 @@
       "id": "tiktok_live_search",
       "name": "TikTok LIVE search",
       "path": "POST /v1/tiktok/live/search",
-      "state": "checking",
-      "since": "2027-01-02T04:02:28Z",
+      "state": "operational",
+      "since": "2027-01-02T04:07:40Z",
       "checks": [
         {
           "id": "tiktok_live_search:tiktok",
           "name": "TikTok",
-          "state": "checking",
-          "since": "2027-01-02T04:02:28Z",
-          "last_checked_at": "2027-01-02T04:02:28Z"
+          "state": "operational",
+          "since": "2027-01-02T04:07:40Z",
+          "last_checked_at": "2027-01-02T04:07:40Z"
         },
         {
           "id": "tiktok_live_search:tiktok_uk",
@@ -512,15 +512,15 @@
       "id": "tiktok_live_room",
       "name": "TikTok LIVE room",
       "path": "POST /v1/tiktok/live/room",
-      "state": "checking",
-      "since": "2027-01-02T04:02:28Z",
+      "state": "operational",
+      "since": "2027-01-02T04:07:40Z",
       "checks": [
         {
           "id": "tiktok_live_room:tiktok",
           "name": "TikTok",
-          "state": "checking",
-          "since": "2027-01-02T04:02:28Z",
-          "last_checked_at": "2027-01-02T04:02:28Z"
+          "state": "operational",
+          "since": "2027-01-02T04:07:40Z",
+          "last_checked_at": "2027-01-02T04:07:40Z"
         }
       ]
     },
@@ -2386,7 +2386,7 @@
       "check": "tiktok_live_search:tiktok",
       "started_at": "2027-01-02T04:02:28Z",
       "confirmed_at": null,
-      "resolved_at": null,
+      "resolved_at": "2027-01-02T04:07:40Z",
       "affected": [
         "tiktok_live_search",
         "tiktok_live_room"
